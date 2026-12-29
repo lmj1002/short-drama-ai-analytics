@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-23T21:01:23",
+  "disconnect": {
+    "thread_id": "http-3d04876d7b8b42078f7abf057ebe99f4",
+    "first_snapshot": "http_404",
+    "timeline": [
+      [
+        0.016,
+        "http_404"
+      ],
+      [
+        0.189,
+        "in_progress"
+      ],
+      [
+        1.199,
+        "completed"
+      ]
+    ],
+    "final_status": "completed",
+    "active_runs_samples": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active_runs_after": 1.0
+  },
+  "slow_client": {
+    "events": [
+      "meta",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "final"
+    ],
+    "elapsed_s": 5.58,
+    "active_runs_after": 0.0
+  }
+}

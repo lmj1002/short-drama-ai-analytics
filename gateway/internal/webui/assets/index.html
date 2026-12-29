@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f5f2">
+  <meta name="description" content="海外短剧运营数据 Agent 工作台。用自然语言提问，获取可追溯的运营分析。">
+  <title>Frame · 短剧数据工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%237662d6'/%3E%3Cpath d='M12 11h17v5H17v4h10v5H17v5h-5z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m5 12 14 0m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8H4l1.5-4A8 8 0 1 1 20 11.5Z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3ZM20 2v4m-2-2h4"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="8" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-5 4 2 4-7"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 8 6 4-6 4V8Z"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M11 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 14h10l1-14M10 10v6M14 10v6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#question">跳到提问</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="工作台导航">
+      <a class="brand" href="/" aria-label="Frame 首页">
+        <span class="brand-mark">f<span></span></span>
+        <span class="brand-name">frame<span>DATA INTELLIGENCE</span></span>
+      </a>
+      <div class="workspace-label"><span class="workspace-avatar">短</span><span>短剧运营空间<small>Project A · Prototype</small></span><span class="workspace-dots">···</span></div>
+      <button class="new-query" id="new-query"><svg class="icon"><use href="#i-plus"/></svg>新建分析<span>⌘ K</span></button>
+      <nav class="primary-nav">
+        <button class="nav-item active" id="workbench"><svg class="icon"><use href="#i-spark"/></svg>数据问答<span class="nav-pill">AI</span></button>
+        <button class="nav-item" id="metrics-guide"><svg class="icon"><use href="#i-layers"/></svg>指标口径<span class="nav-count">10</span></button>
+      </nav>
+      <div class="history-heading"><span>最近分析</span><button class="icon-button" id="clear-history" aria-label="清空分析历史" title="清空分析历史"><svg class="icon"><use href="#i-trash"/></svg></button></div>
+      <div class="history-list" id="history-list"></div>
+      <div class="sidebar-bottom">
+        <div class="prototype-note"><span class="small-dot"></span>真实业务设计 · 合成数据<small>让每一次洞察，都有据可循。</small></div>
+        <button class="profile" id="profile-settings"><span class="profile-avatar">ME</span><span>本地工作台<small>连接与偏好设置</small></span><svg class="icon"><use href="#i-settings"/></svg></button>
+      </div>
+    </aside>
+    <button id="sidebar-backdrop" class="sidebar-backdrop" aria-label="关闭导航" hidden></button>
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="breadcrumb"><button class="icon-button mobile-menu" id="mobile-menu" aria-label="展开导航" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button><svg class="icon"><use href="#i-chat"/></svg><span>工作台</span><span class="breadcrumb-slash">/</span><strong>数据问答</strong></div>
+        <div class="topbar-actions"><button class="mode-button" id="mode-button"><span class="small-dot"></span><span id="mode-label">实时连接</span></button><button class="icon-button context-toggle" id="context-toggle" aria-label="查看数据连接与锚定日" title="数据上下文"><svg class="icon"><use href="#i-layers"/></svg></button><button class="settings-button" id="settings-button"><svg class="icon"><use href="#i-settings"/></svg><span>连接设置</span></button></div>
+      </header>
+      <div class="content-grid">
+        <main class="analysis-panel">
+          <div class="analysis-heading"><div><span class="eyebrow">YOUR ANALYTICS COPILOT</span><h1>数据问答</h1><p>从一个好问题，到一个有依据的答案。</p></div><span class="powered-label"><svg class="icon"><use href="#i-spark"/></svg>LangGraph 驱动</span></div>
+          <div class="demo-banner" id="demo-banner" hidden><svg class="icon"><use href="#i-info"/></svg>演示模式 · 以下结果为预设示例，不调用 Agent，也不代表实际查询结果。</div>
+          <div class="conversation-area" id="conversation-area">
+            <section class="welcome" id="welcome">
+              <div class="welcome-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="art-dot dot-one"></span><span class="art-dot dot-two"></span><div class="art-core"><svg class="icon"><use href="#i-spark"/></svg></div><span class="art-chip chip-chart"><svg class="icon"><use href="#i-chart"/></svg></span><span class="art-chip chip-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+              <span class="welcome-kicker">少一点查表，多一点洞察</span>
+              <h2>你的运营数据，<br>现在可以直接问。</h2>
+              <p>用自然语言探索投放、收入与用户表现。<br>Agent 帮你厘清问题、查询数据，并解释结果。</p>
+              <div class="suggestion-grid">
+                <button class="suggestion" data-question="这周投放 ROI 怎么样？和上周相比呢？"><span class="suggestion-icon lavender"><svg class="icon"><use href="#i-chart"/></svg></span><span><strong>投放是否值得？</strong><small>查看这周 ROI 及环比变化</small></span><svg class="icon suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-question="这周每天的充值金额是多少？"><span class="suggestion-icon peach"><svg class="icon"><use href="#i-layers"/></svg></span><span><strong>收入趋势如何？</strong><small>分析每日充值金额</small></span><svg class="icon suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-question="这周点击率最高的十部剧是哪些？按剧级点击率降序排列。"><span class="suggestion-icon mint"><svg class="icon"><use href="#i-play"/></svg></span><span><strong>哪些剧最受欢迎？</strong><small>探索剧级点击率 TOP 10</small></span><svg class="icon suggestion-arrow"><use href="#i-arrow"/></svg></button>
+                <button class="suggestion" data-question="这周美国和英国的新增用户分别有多少？"><span class="suggestion-icon blue"><svg class="icon"><use href="#i-globe"/></svg></span><span><strong>用户从哪里来？</strong><small>对比地区新增用户</small></span><svg class="icon suggestion-arrow"><use href="#i-arrow"/></svg></button>
+              </div>
+            </section>
+            <div class="messages" id="messages" role="log" aria-label="分析对话" aria-live="polite" aria-relevant="additions"></div>
+          </div>
+          <div class="composer-section">
+            <div class="clarification-hint" id="clarification-hint" hidden><svg class="icon"><use href="#i-chat"/></svg>正在补充当前问题 · 回答后将继续同一条分析</div>
+            <form class="composer" id="query-form">
+              <label class="sr-only" for="question">输入数据问题或澄清回答</label>
+              <textarea id="question" placeholder="问问你的数据，例如：这周投放 ROI 怎么样？" maxlength="2000" rows="2"></textarea>
+              <div class="composer-toolbar"><span class="composer-tag"><svg class="icon"><use href="#i-layers"/></svg>短剧运营数据<span class="composer-divider"></span><span id="composer-mode">只读查询</span></span><div class="composer-right"><span class="character-count" id="character-count">0 / 2000</span><button class="send-button" id="send-button" type="submit" aria-label="发送问题" disabled><svg class="icon"><use href="#i-send"/></svg></button></div></div>
+            </form>
+            <div class="composer-footnote"><span><svg class="icon"><use href="#i-shield"/></svg>受控指标口径 · 只读 SQL · 结果可追溯</span><span>Enter 发送 · Shift + Enter 换行</span></div>
+          </div>
+        </main>
+        <aside class="context-panel" id="context-panel" aria-label="数据上下文">
+          <div class="context-heading"><span>分析上下文</span><svg class="icon"><use href="#i-layers"/></svg></div>
+          <section class="context-card connection-card">
+            <div class="card-heading"><h2>数据连接</h2><button class="icon-button" id="refresh-health" aria-label="刷新服务状态" title="刷新服务状态"><svg class="icon"><use href="#i-refresh"/></svg></button></div>
+            <div class="connection-source"><span class="database-icon"><svg class="icon"><use href="#i-layers"/></svg></span><span><strong>海外短剧数据集</strong><small id="database-name">MySQL · 合成业务数据</small></span></div>
+            <div class="health-summary" id="health-summary" role="status"><span class="status-dot pending"></span>正在检查连接…</div>
+            <div class="component-list" id="component-list"></div>
+            <div class="anchor-block"><span>数据锚定日<svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><strong id="anchor-date">—</strong><small>“今天 / 这周”相对此日期解析，<br>不是系统当前日期。</small></div>
+          </section>
+          <section class="context-card">
+            <div class="card-heading"><h2>你可以分析什么</h2><span class="subtle-label">10 个指标</span></div>
+            <div class="metric-tags"><button data-question="这周投放 ROI 怎么样？">投放 ROI</button><button data-question="这周的广告消耗是多少？">广告消耗</button><button data-question="这周新增用户有多少？">新增用户</button><button data-question="这周的充值金额是多少？">充值金额</button><button data-question="这周付费率怎么样？">付费率</button><button data-question="这周的剧级点击率怎么样？">点击率</button><button data-question="这周完播率怎么样？">完播率</button><button data-question="这周剧留存怎么样？">剧留存</button><button data-question="今天解锁弹框的转化率怎么样？">弹框转化</button><button data-question="今天秒充弹窗占充值弹窗的比例是多少？">秒充占比</button></div>
+          </section>
+          <section class="how-it-works"><span class="eyebrow">BUILT FOR TRUST</span><h2>不止给答案，<br>也给你信任答案的理由。</h2><ol><li><span>01</span><div><strong>先理解，再查询</strong><p>遇到歧义主动澄清，不猜口径。</p></div></li><li><span>02</span><div><strong>用代码计算，用 AI 解读</strong><p>数字来自数据库与确定性计算。</p></div></li><li><span>03</span><div><strong>每个结果，都可追溯</strong><p>配置 Langfuse 后查看完整 Trace。</p></div></li></ol></section>
+          <div class="context-footer">FRAME / PROJECT A<span>运营数据 Agent · Prototype</span></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <dialog id="settings-dialog" class="modal">
+    <form id="settings-form">
+      <div class="modal-heading"><div><span class="eyebrow">CONNECTION</span><h2>连接你的 Agent</h2></div><button class="icon-button" type="button" data-close="settings-dialog" aria-label="关闭连接设置"><svg class="icon"><use href="#i-close"/></svg></button></div>
+      <p class="modal-description">页面与 Go Gateway 同源，无需配置跨域或单独启动前端服务。</p>
+      <label class="field-label" for="api-key">Gateway API Key</label><input id="api-key" type="password" placeholder="输入 GATEWAY_API_KEYS 中的一个 Key" autocomplete="off" spellcheck="false" maxlength="512">
+      <p class="field-help">仅保存在当前标签页的 sessionStorage；不会进入历史记录、导出或页面源码。共享设备请在使用后清除。</p>
+      <label class="field-label" for="user-id">用户标识 <span>可选</span></label><input id="user-id" placeholder="例如：operator-001" autocomplete="off" maxlength="128">
+      <p class="field-help">仅用于请求标记，不代表已验证的用户身份。</p>
+      <label class="demo-toggle"><input id="demo-mode" type="checkbox"><span><strong>使用演示模式</strong><small>无需 Key，以预设示例体验问答与澄清流程。</small></span></label>
+      <div class="modal-actions"><button class="text-button" id="forget-key" type="button">清除 Key</button><button class="primary-button" type="submit">保存设置<svg class="icon"><use href="#i-arrow"/></svg></button></div>
+      <p class="field-help">当前同源地址：<span id="gateway-origin"></span>。非本机部署请启用 HTTPS。</p>
+    </form>
+  </dialog>
+  <dialog id="guide-dialog" class="modal guide-modal">
+    <div class="modal-heading"><div><span class="eyebrow">METRIC REGISTRY</span><h2>指标口径速览</h2></div><button class="icon-button" data-close="guide-dialog" aria-label="关闭指标口径"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <p class="modal-description">概要来自项目受控注册表。实际查询始终由 Agent 使用注册表校验，页面不重算指标。</p>
+    <div class="guide-list" id="guide-list"></div>
+  </dialog>
+  <dialog id="confirm-dialog" class="modal confirm-modal">
+    <div class="modal-heading"><h2>清空本地分析历史？</h2><button class="icon-button" data-close="confirm-dialog" aria-label="取消"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <p class="modal-description">仅删除此浏览器中的历史，不删除 Agent checkpointer 中的会话。此操作不可撤销。</p>
+    <div class="modal-actions"><button class="text-button" data-close="confirm-dialog">取消</button><button class="primary-button" id="confirm-clear">清空历史</button></div>
+  </dialog>
+  <dialog id="context-dialog" class="modal context-modal">
+    <div class="modal-heading"><h2>数据上下文</h2><button class="icon-button" data-close="context-dialog" aria-label="关闭数据上下文"><svg class="icon"><use href="#i-close"/></svg></button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

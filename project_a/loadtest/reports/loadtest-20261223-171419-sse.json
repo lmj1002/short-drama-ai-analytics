@@ -1,0 +1,1245 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T17:14:19",
+    "base_url": "http://127.0.0.1:8082",
+    "mode": "sse",
+    "question": "这周投放 ROI 怎么样？",
+    "requests_per_worker": 4,
+    "timeout_s": 180.0,
+    "levels": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "rows": [
+    {
+      "requests": 4,
+      "ok": 4,
+      "ok_rate": 1.0,
+      "http_429": 0,
+      "http_503": 0,
+      "http_5xx_other": 0,
+      "http_0": 0,
+      "status_breakdown": {
+        "200": 4
+      },
+      "wall_s": 1.857711291871965,
+      "throughput_rps": 2.1531871058227297,
+      "mean_ms": 439.1782084130682,
+      "p50_ms": 423.60908281989396,
+      "p95_ms": 459.84987495467067,
+      "p99_ms": 459.84987495467067,
+      "max_ms": 459.84987495467067,
+      "slot_estimate": 0.945632855513346,
+      "level": 1
+    },
+    {
+      "requests": 8,
+      "ok": 8,
+      "ok_rate": 1.0,
+      "http_429": 0,
+      "http_503": 0,
+      "http_5xx_other": 0,
+      "http_0": 0,
+      "status_breakdown": {
+        "200": 8
+      },
+      "wall_s": 1.7272587919142097,
+      "throughput_rps": 4.6316163145038125,
+      "mean_ms": 428.2558333943598,
+      "p50_ms": 427.4613328743726,
+      "p95_ms": 449.62883298285306,
+      "p99_ms": 449.62883298285306,
+      "max_ms": 449.62883298285306,
+      "slot_estimate": 2.034104955060522,
+      "level": 2
+    },
+    {
+      "requests": 16,
+      "ok": 16,
+      "ok_rate": 1.0,
+      "http_429": 0,
+      "http_503": 0,
+      "http_5xx_other": 0,
+      "http_0": 0,
+      "status_breakdown": {
+        "200": 16
+      },
+      "wall_s": 1.6921143750660121,
+      "throughput_rps": 9.455625598225778,
+      "mean_ms": 415.1398594403872,
+      "p50_ms": 405.12329200282693,
+      "p95_ms": 474.9994999729097,
+      "p99_ms": 474.9994999729097,
+      "max_ms": 474.9994999729097,
+      "slot_estimate": 4.152704709653543,
+      "level": 4
+    },
+    {
+      "requests": 32,
+      "ok": 16,
+      "ok_rate": 0.5,
+      "http_429": 0,
+      "http_503": 16,
+      "http_5xx_other": 0,
+      "http_0": 0,
+      "status_breakdown": {
+        "503:service_busy": 16,
+        "200": 16
+      },
+      "wall_s": 1.6954987500794232,
+      "throughput_rps": 18.87350255994055,
+      "mean_ms": 217.53786463523284,
+      "p50_ms": 50.34937500022352,
+      "p95_ms": 452.4297078605741,
+      "p99_ms": 452.7784171514213,
+      "max_ms": 452.7784171514213,
+      "slot_estimate": 8.288831040754149,
+      "level": 8
+    },
+    {
+      "requests": 64,
+      "ok": 16,
+      "ok_rate": 0.25,
+      "http_429": 0,
+      "http_503": 48,
+      "http_5xx_other": 0,
+      "http_0": 0,
+      "status_breakdown": {
+        "503:service_busy": 48,
+        "200": 16
+      },
+      "wall_s": 1.7723125000484288,
+      "throughput_rps": 36.11101315273192,
+      "mean_ms": 121.47033589280909,
+      "p50_ms": 13.802791945636272,
+      "p95_ms": 461.976874852553,
+      "p99_ms": 476.437124889344,
+      "max_ms": 476.437124889344,
+      "slot_estimate": 15.859170060397545,
+      "level": 16
+    }
+  ],
+  "limit_probe": null,
+  "samples": [
+    {
+      "level": 1,
+      "worker": 0,
+      "start_ms": 100.939332973212,
+      "latency_ms": 455.82641707733274,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 1,
+      "worker": 0,
+      "start_ms": 556.7789170891047,
+      "latency_ms": 423.60908281989396,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 1,
+      "worker": 0,
+      "start_ms": 980.4263750556856,
+      "latency_ms": 459.84987495467067,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 1,
+      "worker": 0,
+      "start_ms": 1440.2838330715895,
+      "latency_ms": 417.42745880037546,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 0,
+      "start_ms": 11.551459087058902,
+      "latency_ms": 427.4613328743726,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 1,
+      "start_ms": 11.94454194046557,
+      "latency_ms": 427.5261249858886,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 0,
+      "start_ms": 439.01724996976554,
+      "latency_ms": 427.00833408162,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 1,
+      "start_ms": 439.4731670618057,
+      "latency_ms": 444.30524995550513,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 0,
+      "start_ms": 866.0355838946998,
+      "latency_ms": 411.58733307383955,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 1,
+      "start_ms": 883.7813748978078,
+      "latency_ms": 394.31154215708375,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 1,
+      "start_ms": 1278.0967499129474,
+      "latency_ms": 444.2179170437157,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 2,
+      "worker": 0,
+      "start_ms": 1277.6299589313567,
+      "latency_ms": 449.62883298285306,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 2,
+      "start_ms": 9.587666019797325,
+      "latency_ms": 449.84379201196134,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 1,
+      "start_ms": 10.018541011959314,
+      "latency_ms": 465.7780840061605,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 3,
+      "start_ms": 9.783833054825664,
+      "latency_ms": 467.2047079075128,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 0,
+      "start_ms": 9.913041023537517,
+      "latency_ms": 474.9994999729097,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 2,
+      "start_ms": 459.4385828822851,
+      "latency_ms": 400.25400021113455,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 1,
+      "start_ms": 475.7997910492122,
+      "latency_ms": 405.12329200282693,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 0,
+      "start_ms": 484.9154578987509,
+      "latency_ms": 414.5605000667274,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 3,
+      "start_ms": 476.9912080373615,
+      "latency_ms": 422.63545794412494,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 2,
+      "start_ms": 859.6958750858903,
+      "latency_ms": 367.90024978108704,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 1,
+      "start_ms": 880.9267079923302,
+      "latency_ms": 397.33141707256436,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 3,
+      "start_ms": 899.6280410792679,
+      "latency_ms": 393.8812499400228,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 0,
+      "start_ms": 899.4786660186946,
+      "latency_ms": 407.9373748973012,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 2,
+      "start_ms": 1227.6032909285277,
+      "latency_ms": 378.6760000512004,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 1,
+      "start_ms": 1278.261249884963,
+      "latency_ms": 413.1868751719594,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 3,
+      "start_ms": 1293.5128330718726,
+      "latency_ms": 398.24070781469345,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 4,
+      "worker": 0,
+      "start_ms": 1307.4298328720033,
+      "latency_ms": 384.6845421940088,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 2,
+      "start_ms": 14.224958140403032,
+      "latency_ms": 48.664874862879515,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 3,
+      "start_ms": 14.337416039779782,
+      "latency_ms": 49.345375038683414,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 4,
+      "start_ms": 14.753583120182157,
+      "latency_ms": 49.36387506313622,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 6,
+      "start_ms": 15.034083044156432,
+      "latency_ms": 50.34937500022352,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 2,
+      "start_ms": 62.89908313192427,
+      "latency_ms": 3.9210000541061163,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 4,
+      "start_ms": 64.12158301100135,
+      "latency_ms": 3.0025001615285873,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 3,
+      "start_ms": 63.733624992892146,
+      "latency_ms": 3.948458004742861,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 2,
+      "start_ms": 66.82279100641608,
+      "latency_ms": 3.6903340369462967,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 4,
+      "start_ms": 67.1262911055237,
+      "latency_ms": 4.132583970203996,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 6,
+      "start_ms": 65.3869160450995,
+      "latency_ms": 6.495666923001409,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 3,
+      "start_ms": 67.6839160732925,
+      "latency_ms": 4.291083896532655,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 2,
+      "start_ms": 70.5190000589937,
+      "latency_ms": 3.8205410819500685,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 4,
+      "start_ms": 71.26154098659754,
+      "latency_ms": 3.438125131651759,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 3,
+      "start_ms": 71.97641604579985,
+      "latency_ms": 4.169959109276533,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 6,
+      "start_ms": 71.88441604375839,
+      "latency_ms": 4.307917086407542,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 6,
+      "start_ms": 76.1945410631597,
+      "latency_ms": 1.0285840835422277,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 8,
+      "worker": 5,
+      "start_ms": 14.619875000789762,
+      "latency_ms": 429.80812513269484,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 0,
+      "start_ms": 14.420625055208802,
+      "latency_ms": 430.42999994941056,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 7,
+      "start_ms": 14.044207986444235,
+      "latency_ms": 452.7784171514213,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 1,
+      "start_ms": 14.865208184346557,
+      "latency_ms": 452.4297078605741,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 5,
+      "start_ms": 444.4313331041485,
+      "latency_ms": 398.10529188252985,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 0,
+      "start_ms": 444.85287507995963,
+      "latency_ms": 408.977665938437,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 7,
+      "start_ms": 466.82654111646116,
+      "latency_ms": 410.60216701589525,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 1,
+      "start_ms": 467.29795797728,
+      "latency_ms": 410.3188330773264,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 5,
+      "start_ms": 842.5398750696331,
+      "latency_ms": 424.1770829539746,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 0,
+      "start_ms": 853.8340001832694,
+      "latency_ms": 422.1884999424219,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 7,
+      "start_ms": 877.4318750947714,
+      "latency_ms": 412.54958300851285,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 1,
+      "start_ms": 877.6224160101265,
+      "latency_ms": 425.04737502895296,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 5,
+      "start_ms": 1266.7205000761896,
+      "latency_ms": 424.5823749806732,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 7,
+      "start_ms": 1289.9876250885427,
+      "latency_ms": 404.00483296252787,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 0,
+      "start_ms": 1276.026625186205,
+      "latency_ms": 418.41904097236693,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 8,
+      "worker": 1,
+      "start_ms": 1302.6763331145048,
+      "latency_ms": 392.8224169649184,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 9,
+      "start_ms": 24.980833055451512,
+      "latency_ms": 40.243374882265925,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 11,
+      "start_ms": 25.387082947418094,
+      "latency_ms": 40.34837521612644,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 12,
+      "start_ms": 25.588582968339324,
+      "latency_ms": 40.63470917753875,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 10,
+      "start_ms": 25.443667080253363,
+      "latency_ms": 41.96104104630649,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 4,
+      "start_ms": 27.05608308315277,
+      "latency_ms": 40.53429188206792,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 5,
+      "start_ms": 25.176167022436857,
+      "latency_ms": 42.513041058555245,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 15,
+      "start_ms": 24.457582971081138,
+      "latency_ms": 43.46370906569064,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 1,
+      "start_ms": 26.26275015063584,
+      "latency_ms": 41.73466679640114,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 13,
+      "start_ms": 26.39579214155674,
+      "latency_ms": 41.7792908847332,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 0,
+      "start_ms": 26.007625041529536,
+      "latency_ms": 42.48929210007191,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 8,
+      "start_ms": 25.32662497833371,
+      "latency_ms": 44.1794169601053,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 6,
+      "start_ms": 25.24424996227026,
+      "latency_ms": 44.83320820145309,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 9,
+      "start_ms": 65.2302501257509,
+      "latency_ms": 10.943833040073514,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 11,
+      "start_ms": 65.73929195292294,
+      "latency_ms": 11.37045817449689,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 4,
+      "start_ms": 67.59191700257361,
+      "latency_ms": 11.24712498858571,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 5,
+      "start_ms": 67.69320811145008,
+      "latency_ms": 11.544334003701806,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 6,
+      "start_ms": 70.08154201321304,
+      "latency_ms": 9.841040940955281,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 1,
+      "start_ms": 67.9984581656754,
+      "latency_ms": 12.430541915819049,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 10,
+      "start_ms": 67.40654213353992,
+      "latency_ms": 14.126583002507687,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 8,
+      "start_ms": 69.51020797714591,
+      "latency_ms": 12.24387506954372,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 13,
+      "start_ms": 68.17620806396008,
+      "latency_ms": 13.802791945636272,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 0,
+      "start_ms": 68.49887501448393,
+      "latency_ms": 15.363292070105672,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 11,
+      "start_ms": 77.11179205216467,
+      "latency_ms": 6.982166087254882,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 12,
+      "start_ms": 66.22612499631941,
+      "latency_ms": 18.15016707405448,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 15,
+      "start_ms": 67.92279216460884,
+      "latency_ms": 16.53804094530642,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 9,
+      "start_ms": 76.17679215036333,
+      "latency_ms": 8.53774999268353,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 1,
+      "start_ms": 80.43312514200807,
+      "latency_ms": 5.996291991323233,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 5,
+      "start_ms": 79.2417919728905,
+      "latency_ms": 7.40395812317729,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 13,
+      "start_ms": 81.98216697201133,
+      "latency_ms": 5.804750137031078,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 4,
+      "start_ms": 78.8464171346277,
+      "latency_ms": 9.050082881003618,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 0,
+      "start_ms": 83.86479201726615,
+      "latency_ms": 4.330541007220745,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 8,
+      "start_ms": 81.75720809958875,
+      "latency_ms": 7.906167069450021,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 10,
+      "start_ms": 81.53595798648894,
+      "latency_ms": 8.236292051151395,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 1,
+      "start_ms": 86.43612498417497,
+      "latency_ms": 4.348332993686199,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 9,
+      "start_ms": 84.71687510609627,
+      "latency_ms": 6.3110829796642065,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 15,
+      "start_ms": 84.46225011721253,
+      "latency_ms": 6.633457960560918,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 6,
+      "start_ms": 79.92699998430908,
+      "latency_ms": 11.408332968130708,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 11,
+      "start_ms": 84.09579214639962,
+      "latency_ms": 7.444415939971805,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 5,
+      "start_ms": 86.65016712620854,
+      "latency_ms": 5.379125010222197,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 12,
+      "start_ms": 84.37800011597574,
+      "latency_ms": 8.217499824240804,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 13,
+      "start_ms": 87.78904215432703,
+      "latency_ms": 5.648915888741612,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 8,
+      "start_ms": 89.66500009410083,
+      "latency_ms": 3.8738329894840717,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 0,
+      "start_ms": 88.19649997167289,
+      "latency_ms": 5.792250158265233,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 4,
+      "start_ms": 87.89783297106624,
+      "latency_ms": 6.173792062327266,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 10,
+      "start_ms": 89.77683307603002,
+      "latency_ms": 4.667459055781364,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 6,
+      "start_ms": 91.33825008757412,
+      "latency_ms": 3.268708009272814,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 15,
+      "start_ms": 91.09975001774728,
+      "latency_ms": 4.007500130683184,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 12,
+      "start_ms": 92.59887505322695,
+      "latency_ms": 3.670667065307498,
+      "http_status": 503,
+      "business_status": null,
+      "error_code": "service_busy"
+    },
+    {
+      "level": 16,
+      "worker": 3,
+      "start_ms": 25.887333089485765,
+      "latency_ms": 440.53775002248585,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 2,
+      "start_ms": 24.684624979272485,
+      "latency_ms": 442.2042921651155,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 7,
+      "start_ms": 24.857457960024476,
+      "latency_ms": 459.5300001092255,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 14,
+      "start_ms": 25.06554196588695,
+      "latency_ms": 463.74004101380706,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 3,
+      "start_ms": 466.4323751349002,
+      "latency_ms": 419.61962496861815,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 14,
+      "start_ms": 488.81400004029274,
+      "latency_ms": 447.4102919921279,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 2,
+      "start_ms": 466.8927921447903,
+      "latency_ms": 476.437124889344,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 7,
+      "start_ms": 484.39008300192654,
+      "latency_ms": 462.13508397340775,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 7,
+      "start_ms": 946.5277080889791,
+      "latency_ms": 391.42875000834465,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 3,
+      "start_ms": 886.0600001644343,
+      "latency_ms": 461.976874852553,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 2,
+      "start_ms": 943.3329170569777,
+      "latency_ms": 417.8989580832422,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 14,
+      "start_ms": 936.2277500331402,
+      "latency_ms": 425.663375062868,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 7,
+      "start_ms": 1337.9597919993103,
+      "latency_ms": 407.43545815348625,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 3,
+      "start_ms": 1348.0397921521217,
+      "latency_ms": 423.4698328655213,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 14,
+      "start_ms": 1361.8934999685735,
+      "latency_ms": 410.1313331630081,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    },
+    {
+      "level": 16,
+      "worker": 2,
+      "start_ms": 1361.2396670505404,
+      "latency_ms": 411.0728329978883,
+      "http_status": 200,
+      "business_status": "completed",
+      "error_code": null
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-23T21:04:18",
+  "disconnect": {
+    "thread_id": "http-89309f05ff8c4a37a646c69baff74839",
+    "first_snapshot": "in_progress",
+    "timeline": [
+      [
+        0.011,
+        "in_progress"
+      ],
+      [
+        2.216,
+        "completed"
+      ]
+    ],
+    "final_status": "completed",
+    "active_runs_samples": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active_runs_after": 0.0,
+    "active_runs_time_to_zero_s": 0.564,
+    "audit_line_status": "client_disconnected",
+    "audit_line_latency_ms": 23
+  },
+  "slow_client": {
+    "events": [
+      "meta",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "progress",
+      "final"
+    ],
+    "elapsed_s": 5.56,
+    "active_runs_after": 0.0
+  }
+}

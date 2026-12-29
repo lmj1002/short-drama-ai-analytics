@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-24T11:01:19",
+  "delay_ms": 800,
+  "S1_midrun_crash": {
+    "thread_id": "http-316632d71cc04ceb9923b489d492d938",
+    "killed": true,
+    "health_after_kill": "down",
+    "health_after_restart": "ok",
+    "snapshot_after_restart": {
+      "http": 200,
+      "status": "in_progress",
+      "final_answer": ""
+    },
+    "resume_after_restart": {
+      "http": 409,
+      "status": null,
+      "error_code": "not_awaiting_clarification"
+    },
+    "snapshot_after_resume_attempt": {
+      "http": 200,
+      "status": "in_progress",
+      "final_answer": ""
+    }
+  },
+  "S2_awaiting_crash": {
+    "initial": {
+      "http": 200,
+      "status": "need_clarification",
+      "thread_id": "http-9ff0cb3f24e14c57a020dac532cdc8ac"
+    },
+    "snapshot_after_restart": {
+      "http": 200,
+      "status": "need_clarification",
+      "final_answer": ""
+    },
+    "resume_after_restart": {
+      "http": 200,
+      "status": "completed",
+      "error_code": null
+    },
+    "snapshot_after_resume": {
+      "http": 200,
+      "status": "completed",
+      "final_answer": "本周点击率表现最好的十部剧中，D042 神算王妃（0.1591）、D029 Love in Riyadh（0.1573）"
+    },
+    "duplicate_resume_after_complete": {
+      "http": 409,
+      "status": null,
+      "error_code": "not_awaiting_clarification"
+    }
+  },
+  "S3_idempotency": {
+    "initial": {
+      "http": 200,
+      "status": "completed",
+      "thread_id": "http-b750618395ff4f16ad6a47309ef86738"
+    },
+    "resume_completed_thread": {
+      "http": 409,
+      "status": null,
+      "error_code": "not_awaiting_clarification"
+    },
+    "resume_missing_thread": {
+      "http": 404,
+      "status": null,
+      "error_code": "thread_not_found"
+    }
+  }
+}

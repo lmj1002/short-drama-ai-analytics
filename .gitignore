@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# 本仓库保存：project_a/ 与 gateway/ 源码、评测 / 压测报告与项目文档。
+# 下列内容属于本机环境、运行时产物或密钥，不入库。
+# ---------------------------------------------------------------
+
+# ---- Python 环境与缓存 ----
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 本地配置与密钥（绝不提交）----
+.env
+# 含 gateway/.env.gateway
+.env.*
+!.env.example
+
+# ---- 运行时数据 ----
+# LangGraph checkpointer（约 138MB/个）
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+project_a/eval/reports/tmp/
+
+# ---- 构建产物 ----
+gateway/bin/
+gateway/gateway.exe
+node_modules/
+
+# ---- 图片原件（同名 .jpg 派生版如入库）----
+*.heic
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
